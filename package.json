@@ -1,0 +1,12 @@
+{
+  "name": "cves-testing",
+  "version": "1.0.0",
+  "dependencies": {
+    "shrugging-logging": "1.0.1",
+    "coffee-project": "1.7.5",
+    "lodash": "4.17.5",
+    "axios": "0.18.0",
+    "express": "4.16.0",
+    "qs": "6.5.1"
+  }
+}
